@@ -1,6 +1,6 @@
 {
   "enabledPlugins": {
-    "NnTesting@nn-swift-skills": true,
+    "nn-testing@nn-private-skills-marketplace": true,
     "NnTestKit@nn-skills-marketplace": true
   }
 }
