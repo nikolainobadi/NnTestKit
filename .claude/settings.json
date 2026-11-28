@@ -1,6 +1,7 @@
 {
   "enabledPlugins": {
     "nn-testing@nn-private-skills-marketplace": true,
-    "NnTestKit@nn-skills-marketplace": true
+    "nn-test-kit@nn-skills-marketplace": true,
+    "nn-ui-testing@nn-private-skills-marketplace": true
   }
 }
