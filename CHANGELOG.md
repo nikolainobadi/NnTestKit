@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.2] - 2026-11-28
+
+### Changed
+- **BREAKING**: The `NnTestKit` plugin and API reference skill are renamed `nn-test-kit` and moved to `Skills/nn-test-kit`. Update plugin registrations from `NnTestKit` to `nn-test-kit` and skill references from `NnTestKit:NnTestKit` to `nn-test-kit:nn-test-kit`
+
 ## [2.3.1] - 2026-11-27
 
 ### Changed
@@ -169,7 +174,8 @@ Documentation and tooling release. No public API changes.
 - Swift 5.5 support with iOS 15+ and macOS 12+ platform requirements
 - Comprehensive README documentation
 
-[Unreleased]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.1...HEAD
+[Unreleased]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.2...HEAD
+[2.3.2]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.1...2.3.2
 [2.3.1]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.0...2.3.1
 [2.3.0]: https://github.com/nikolainobadi/NnTestKit/compare/2.2.1...2.3.0
 [2.2.0]: https://github.com/nikolainobadi/NnTestKit/compare/v2.1.0...v2.2.0

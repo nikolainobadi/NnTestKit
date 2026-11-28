@@ -120,14 +120,14 @@ consumed by every project that installs it.
 
 ### API reference only
 
-The `NnTestKit` plugin holds NnTestKit's API reference and nothing else. Unit and UI test
+The `nn-test-kit` plugin holds NnTestKit's API reference and nothing else. Unit and UI test
 conventions (`swift-unit-tests`, `swift-ui-tests`) are maintained outside this
-repo as separate plugins. The `NnTestKit` plugin must not depend on or mention them: it
+repo as separate plugins. The `nn-test-kit` plugin must not depend on or mention them: it
 declares no `"dependencies"`, and its skill files make no reference to them.
 
 **Layering rule:** API facts (signatures, parameters, behavior of
 `@LeakTracked`, `trackForMemoryLeaks`, `BaseUITestCase`, seeding helpers, …)
-belong in the `NnTestKit` skill. Conventions about how to structure and write
+belong in the `nn-test-kit` skill. Conventions about how to structure and write
 tests do not.
 
 ### It lives here so it changes with the API
