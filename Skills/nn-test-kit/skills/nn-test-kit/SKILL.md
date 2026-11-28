@@ -1,5 +1,5 @@
 ---
-name: NnTestKit
+name: nn-test-kit
 description: NnTestKit Swift API reference for iOS/macOS testing utilities. USE WHEN writing XCTest tests, Swift Testing tests, UI tests, memory leak tracking, publisher testing, Observable testing, test assertions, @LeakTracked macro, BaseUITestCase, trackForMemoryLeaks, expectObservationFires, observationStream, UI test seeding, launchSeeded.
 user-invocable: true
 ---

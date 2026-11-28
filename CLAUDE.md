@@ -116,7 +116,7 @@ consumed by every project that installs it.
 
 | Plugin | Skill | Covers |
 |---|---|---|
-| `Skills/NnTestKit` | `skills/NnTestKit` | The API reference — `UnitTestApi.md`, `SwiftTestingApi.md`, `UITestApi.md` — plus `LeakTrackingConventions.md` |
+| `Skills/nn-test-kit` | `skills/nn-test-kit` | The API reference — `UnitTestApi.md`, `SwiftTestingApi.md`, `UITestApi.md` — plus `LeakTrackingConventions.md` |
 
 ### API reference only
 
@@ -143,7 +143,7 @@ enforces this; it is a review convention.
 ### `plugin.json` `version` is written by nnex
 
 `nnex ship package` sets the `version` field in
-`Skills/NnTestKit/.claude-plugin/plugin.json` to the release tag on every
+`Skills/nn-test-kit/.claude-plugin/plugin.json` to the release tag on every
 release. **Do not edit it by hand.** Claude Code reads this field first when
 deciding whether an installed plugin has an update, so a hand-typed number that
 falls behind keeps consumers on an old copy. Because nnex writes it alongside the
@@ -158,11 +158,11 @@ branch:
 ```jsonc
 // nn-swift-skills/.claude-plugin/marketplace.json
 {
-  "name": "NnTestKit",
+  "name": "nn-test-kit",
   "source": {
     "source": "git-subdir",
     "url": "https://github.com/nikolainobadi/NnTestKit.git",
-    "path": "Skills/NnTestKit",
+    "path": "Skills/nn-test-kit",
     "ref": "2.2.1"          // <- bumped on every release
   }
 }
@@ -176,6 +176,6 @@ actually depend on.
 
 **The failure mode to know about:** an unbumped `ref` serves the previous
 release's documentation forever. Nothing errors and nothing warns. The skill folder
-(`Skills/NnTestKit`) is listed as the target's `skills` in `.nnex/nnex.json`, so
+(`Skills/nn-test-kit`) is listed as the target's `skills` in `.nnex/nnex.json`, so
 every `nnex ship package` publishes it. If it ever drops out of that list, the API
 reference goes silently stale.

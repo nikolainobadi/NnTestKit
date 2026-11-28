@@ -4,7 +4,7 @@
       "name" : "NnTestKit",
       "path" : ".",
       "skills" : [
-        "Skills/NnTestKit"
+        "Skills/nn-test-kit"
       ],
       "targetType" : "library"
     }

@@ -1,6 +1,6 @@
 {
   "version": "2.3.1",
-  "name": "NnTestKit",
+  "name": "nn-test-kit",
   "description": "NnTestKit testing plugin — NnTestKit API reference and NnTestKit leak-tracking conventions.",
   "author": { "name": "Nikolai Nobadi" }
 }
