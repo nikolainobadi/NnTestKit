@@ -1,0 +1,9 @@
+{
+  "tests": {
+    "steps": [
+      { "glob": "Sources/**", "job": "macOS" },
+      { "glob": "Tests/**", "job": "macOS" }
+    ],
+    "phaseEnd": { "workflow": "everything" }
+  }
+}

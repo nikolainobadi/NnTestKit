@@ -50,6 +50,12 @@ let package = Package(
             ]
         ),
         .testTarget(
+            name: "NnTestVariablesTests",
+            dependencies: [
+                "NnTestVariables"
+            ]
+        ),
+        .testTarget(
             name: "NnSwiftTestingHelpersTests",
             dependencies: [
                 "NnSwiftTestingHelpers",

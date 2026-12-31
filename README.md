@@ -393,6 +393,8 @@ Easily pass in any environment variables to be used in the app during UI tests. 
 
 When UI testing, the environment variable `IS_UI_TESTING` is automatically passed into the environment. Like `ProcessInfo.isTesting`, `ProcessInfo.isUITesting` can be accessed by importing the smaller library `NnTestVariables` so it won't cause too much bloat if used in production.
 
+Firebase emulator addresses are passed on automatically too. `BaseUITestCase` copies every variable of the test process whose name ends in `_EMULATOR_HOST`, such as `FIRESTORE_EMULATOR_HOST`, to the app's environment. When there are none, nothing is passed. If you override `setUpWithError`, call `super`. An address you set before calling `super` is kept, and one you set afterwards replaces the one passed on.
+
 ```swift
 // App target 
 import SwiftUI
