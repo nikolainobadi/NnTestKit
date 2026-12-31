@@ -1,6 +1,9 @@
 {
   "targets" : [
     {
+      "buildAndTestCommands" : [
+        "nnci workflow run everything"
+      ],
       "name" : "NnTestKit",
       "path" : ".",
       "skills" : [
