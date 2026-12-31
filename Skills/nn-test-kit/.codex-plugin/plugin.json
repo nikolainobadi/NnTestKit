@@ -1,0 +1,13 @@
+{
+  "author" : {
+    "name" : "Nikolai Nobadi"
+  },
+  "description" : "NnTestKit testing plugin — NnTestKit API reference and NnTestKit leak-tracking conventions.",
+  "interface" : {
+    "category" : "Productivity",
+    "displayName" : "nn-test-kit"
+  },
+  "name" : "nn-test-kit",
+  "skills" : "./skills/",
+  "version" : "2.4.0"
+}

@@ -7,8 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-30
+
 ### Added
-- `BaseUITestCase` passes Firebase emulator addresses on to the launched app: every variable of the test process whose name ends in `_EMULATOR_HOST`. Values already set in `app.launchEnvironment` are kept
+- `BaseUITestCase` forwards Firebase emulator addresses to the launched app by copying every test process variable whose name ends in `_EMULATOR_HOST`. Values already set in `app.launchEnvironment` are kept. If you override `setUpWithError()`, call `super.setUpWithError()` to enable forwarding.
 
 ## [2.3.2] - 2026-11-28
 
@@ -177,7 +179,8 @@ Documentation and tooling release. No public API changes.
 - Swift 5.5 support with iOS 15+ and macOS 12+ platform requirements
 - Comprehensive README documentation
 
-[Unreleased]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.2...HEAD
+[Unreleased]: https://github.com/nikolainobadi/NnTestKit/compare/2.4.0...HEAD
+[2.4.0]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.2...2.4.0
 [2.3.2]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.1...2.3.2
 [2.3.1]: https://github.com/nikolainobadi/NnTestKit/compare/2.3.0...2.3.1
 [2.3.0]: https://github.com/nikolainobadi/NnTestKit/compare/2.2.1...2.3.0

@@ -13,6 +13,13 @@ NnTestKit is a Swift package providing testing utilities for iOS/macOS projects.
 
 ## Build & Test Commands
 
+The release build and test command in `.nnex/nnex.json` is
+`nnci workflow run everything`. The workflow in `.nnci/nnci.json` runs the
+`macOS` and `iOS` jobs for the `NnTestKit-Package` scheme, with the iOS job
+targeting the simulator. The test steps in `.nnass/config.json` select the
+`macOS` job for changes under `Sources/` or `Tests/` and use the `everything`
+workflow at phase end.
+
 ```bash
 # Build the package
 swift build
@@ -46,7 +53,10 @@ swift package clean
 - Combine publisher testing utilities (Swift 6 compatible with `@preconcurrency`)
 
 **NnUITestHelpers/BaseUITestCase.swift**: UI testing base class providing:
-- Environment variable setup helpers
+- Environment variable setup helpers. `setUpWithError()` copies test-process
+  variables ending in `_EMULATOR_HOST` (for example, `FIRESTORE_EMULATOR_HOST`)
+  into `app.launchEnvironment`, preserving values already set there.
+  Overrides must call `super.setUpWithError()` for automatic forwarding.
 - UI element waiting and interaction
 - Date picker, row selection/deletion helpers
 - Third-party alert handling
@@ -63,6 +73,10 @@ swift package clean
 **NnTestVariables/TestVariables.swift**: ProcessInfo extensions for test detection (`isTesting`, `isUITesting`)
 
 ## Testing Patterns
+
+The `NnTestVariablesTests` target uses Swift Testing. Its
+`EmulatorEnvironmentTests` suite covers which environment variables qualify
+for emulator host forwarding.
 
 ### Memory Leak Detection
 
