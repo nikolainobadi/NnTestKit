@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `BaseUITestCase` passes Firebase emulator addresses on to the launched app: every variable of the test process whose name ends in `_EMULATOR_HOST`. Values already set in `app.launchEnvironment` are kept
+
 ## [2.3.2] - 2026-11-28
 
 ### Changed

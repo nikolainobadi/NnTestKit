@@ -16,5 +16,10 @@ open class BaseUITestCase: XCTestCase {
     open override func setUpWithError() throws {
         continueAfterFailure = false
         app.launchEnvironment[IS_UI_TESTING] = IS_TRUE
+
+        let emulatorEnvironment = EmulatorEnvironment(environment: ProcessInfo.processInfo.environment)
+
+        // XCUITest doesn't pass the test's own variables to the app. A value the test already set wins.
+        app.launchEnvironment.merge(emulatorEnvironment.addresses) { current, _ in current }
     }
 }

@@ -37,6 +37,8 @@ open class BaseUITestCase: XCTestCase {
 ### Behavioral Notes
 
 - `setUpWithError()` sets `continueAfterFailure = false` and injects `IS_UI_TESTING = IS_TRUE` into `app.launchEnvironment`.
+- `setUpWithError()` also copies every variable of the test process whose name ends in `_EMULATOR_HOST`, such as `FIRESTORE_EMULATOR_HOST`, to `app.launchEnvironment`, so the app can connect to the same Firebase emulators. Don't write code that passes them on. When the test process has none, nothing is copied. A value set before calling `super` is kept, and one set afterwards replaces the copied one.
+- An override of `setUpWithError()` must call `super`, or the app gets none of these variables.
 - Does **not** call `app.launch()` — subclasses must call it themselves (or use `launchSeeded`).
 - All methods below are `public` extensions on `BaseUITestCase`.
 

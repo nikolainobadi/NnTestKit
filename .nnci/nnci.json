@@ -1,0 +1,39 @@
+{
+  "jobs" : [
+    {
+      "destinations" : [
+        {
+          "arch" : "arm64",
+          "name" : "My Mac",
+          "platform" : "macOS"
+        }
+      ],
+      "name" : "macOS",
+      "scheme" : "NnTestKit-Package"
+    },
+    {
+      "destinations" : [
+        {
+          "arch" : "arm64",
+          "name" : "iPhone 18 Pro",
+          "platform" : "iOS Simulator"
+        }
+      ],
+      "name" : "iOS",
+      "scheme" : "NnTestKit-Package"
+    }
+  ],
+  "workflows" : [
+    {
+      "name" : "everything",
+      "steps" : [
+        {
+          "jobs" : [
+            "macOS",
+            "iOS"
+          ]
+        }
+      ]
+    }
+  ]
+}
